@@ -20,7 +20,7 @@ A drone racing game with two modes: first-person VR, viewed through an in-game t
 ## Screenshots
 
 | ![Режим MR](img/mr.png) |
-|---|---|
+|---|
 | Режим MR | 
 | ![Режим VR](img/vr.png)  |
 | Режим VR |
